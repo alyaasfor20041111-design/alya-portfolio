@@ -2,11 +2,7 @@ import { useEffect, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { ThemeContext } from './theme'
 
-function getInitialTheme() {
-  const saved = localStorage.getItem('theme')
-  if (saved) return saved
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
-}
+const getInitialTheme = () => (document.documentElement.classList.contains('dark') ? 'dark' : 'light')
 
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(getInitialTheme)
