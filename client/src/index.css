@@ -79,6 +79,11 @@
   }
 
   body {
-    @apply bg-bg text-ink font-sans text-lg leading-relaxed antialiased transition-colors duration-300;
+    @apply bg-bg text-ink font-sans text-lg leading-relaxed antialiased;
   }
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.35s;
 }
