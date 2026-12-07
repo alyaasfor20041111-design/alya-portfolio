@@ -23,6 +23,8 @@
   --soft: #66728A;
   --line: #E4DCCB;
   --sun-soft: #FFF1B8;
+  --tint: rgb(35 50 74 / 0.04);
+  --header: rgb(251 247 238 / 0.88);
 }
 
 .dark {
@@ -34,6 +36,8 @@
   --soft: #8E99AD;
   --line: rgb(251 247 238 / 0.11);
   --sun-soft: rgb(255 227 110 / 0.14);
+  --tint: rgb(251 247 238 / 0.05);
+  --header: rgb(19 30 51 / 0.86);
 }
 
 @theme inline {
@@ -45,6 +49,8 @@
   --color-soft: var(--soft);
   --color-line: var(--line);
   --color-sun-soft: var(--sun-soft);
+  --color-tint: var(--tint);
+  --color-header: var(--header);
 }
 
 /* ألوان ثابتة بالوضعين */
@@ -67,6 +73,11 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+  }
+
   body {
     @apply bg-bg text-ink font-sans text-lg leading-relaxed antialiased transition-colors duration-300;
   }
